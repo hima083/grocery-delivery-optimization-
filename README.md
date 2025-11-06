@@ -1,16 +1,16 @@
-# Grocery Delivery Route Optimization 🚛
+# Grocery Delivery Route Optimization 
 
-## 📌 Overview
+##  Overview
 This project focuses on optimizing grocery delivery routes using distributed computation with **Apache Spark** and **GraphX**.
 By modeling delivery points as graph vertices and routes as edges, it applies shortest path algorithms to minimize total travel distance and improve efficiency.
 
-## ⚙️ Tech Stack
+##  Tech Stack
 - Python
 - Apache Spark (RDD + DataFrame APIs)
 - GraphX (Shortest Path Algorithm)
 - Pandas, NumPy
 
-## 🚀 How to Run
+##  How to Run
 ```bash
 pip install -r requirements.txt
 python src/data_ingestion.py
