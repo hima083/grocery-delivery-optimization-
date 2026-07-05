@@ -1,4 +1,4 @@
-# Grocery Delivery Route Optimization 🚛
+# Grocery Delivery Route Optimization 
 
 ## Overview
 Distributed-capable pipeline that ingests delivery location data, computes pairwise distances, and generates optimized
